@@ -36,13 +36,11 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap; 
 }
 .input-content input {
   width: 30vw;
   height: 50px;
-  padding-left: 20px;
-  font-size: 18px;
-  border: none;
   background-color: var(--card-background);
   box-shadow: 0 2px 5px var(--shadow-color);
   border-radius: 8px;
@@ -280,4 +278,13 @@ body {
   width: 100px;
   height: 30px;
   text-align: center;
+}
+@media (max-width: 600px) {
+  .input-content .input input,
+  .input-content .get-recipe button {
+    width: 100%;
+    min-width: unset;
+    font-size: 14px;
+  }
+  
 }

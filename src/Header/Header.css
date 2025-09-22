@@ -154,3 +154,8 @@
   font-size: 16px;
   font-style: italic;
 }
+@media (max-width: 600px){
+  .cart-dropdown{
+    width: 90%;
+  }
+}
